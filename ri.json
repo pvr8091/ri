@@ -64,6 +64,12 @@
         "key": "f44038797e111134",
         "expirydate": "07-12-2026",
         "Allowoffline": false
+    },
+    {
+        "device_id": "1928ffdc9e977a9e",
+        "key": "1928ffdc9e977a9e",
+        "expirydate": "26-12-2026",
+        "Allowoffline": false
     }
 
 
